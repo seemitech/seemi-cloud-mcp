@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "seemi-cloud": {
+      "serverUrl": "https://cloudportal.seemi.net/mcp"
+    }
+  }
+}
