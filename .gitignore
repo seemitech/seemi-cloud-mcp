@@ -1,0 +1,13 @@
+# Never commit secrets or the MCP Registry signing key
+.env
+.env.*
+*.pem
+*.key
+mcp-registry-auth
+.mcpregistry_*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vs/
+.idea/

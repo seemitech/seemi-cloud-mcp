@@ -1,0 +1,14 @@
+{
+  "name": "seemitech",
+  "owner": {
+    "name": "Seemi Technology Group FZC",
+    "email": "cloud.support@seemi.net"
+  },
+  "plugins": [
+    {
+      "name": "seemi-cloud",
+      "source": "./",
+      "description": "Create and manage PostgreSQL, MySQL, Redis, RabbitMQ and S3-compatible storage on Seemi Cloud from your AI agent, including backups and restores. Sign in with Microsoft or Google; free tier available."
+    }
+  ]
+}

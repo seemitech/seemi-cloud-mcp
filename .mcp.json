@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seemi-cloud": {
+      "type": "http",
+      "url": "https://cloudportal.seemi.net/mcp"
+    }
+  }
+}
