@@ -1,10 +1,6 @@
-# Never commit secrets or the MCP Registry signing key
-.env
-.env.*
+# Private keys never belong in this repository
 *.pem
 *.key
-mcp-registry-auth
-.mcpregistry_*
 
 # OS and editor files
 .DS_Store

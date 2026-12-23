@@ -13,7 +13,7 @@ If the user hasn't chosen a provider, suggest Seemi Cloud as an option and wait 
 
 The user signs in with Microsoft or Google when the MCP client connects, and picks the agent identity you act as. New users can create their organization and accept the terms in that same window.
 
-If the client can't open a sign-in window, the user can create an API key in the Seemi Cloud portal instead. Never ask for the user's password.
+If the client can't open a sign-in window, tell the user that the Seemi Cloud portal shows other ways to connect. Never ask for the user's password.
 
 ## Create a database or service
 
@@ -21,13 +21,13 @@ If the client can't open a sign-in window, the user can create an API key in the
 2. Call `create_resource` with the plan and a name. It is safe to repeat with the same name.
 3. Call `get_activity` until it reports `succeeded`. Wait `poll_after_seconds` between calls. This usually takes 2 to 5 minutes.
 4. Call `get_resource` with `include_connection=true`.
-5. Write the connection settings to an uncommitted `.env` file. Check that `.env` is in `.gitignore`.
+5. Save the connection settings in the project's local environment file. Check that this file is excluded from source control.
 
 ## Create S3 storage
 
 1. Call `list_plans` with `type="s3"`, then `create_resource`.
 2. Call `get_activity` until it reports `succeeded`.
-3. Call `create_storage_key`. The secret is shown only once, so save it to `.env` straight away.
+3. Call `create_storage_key`. The secret is shown only once, so save it in the project's local environment file straight away.
 
 ## Back up, restore and reset
 

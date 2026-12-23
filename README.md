@@ -2,13 +2,13 @@
 
 Create and manage cloud databases and storage from your AI assistant.
 
-[Product page](https://cloud.seemi.net/features/mcp) · [Agent guide](https://cloudportal.seemi.net/agents.md) · [Pricing](https://cloud.seemi.net/pricing) · [Status](https://cloud.seemi.net/status)
+[Product page](https://cloud.seemi.net/features/mcp) · [Pricing](https://cloud.seemi.net/pricing) · [Status](https://cloud.seemi.net/status)
 
 ---
 
 Connect your AI assistant to [Seemi Cloud](https://cloud.seemi.net) and ask for what you need in plain language. Your assistant creates the service, waits until it's ready and writes the connection settings to your project.
 
-> "Create a free PostgreSQL database on Seemi Cloud and put the connection string in my .env file."
+> "Create a free PostgreSQL database on Seemi Cloud and connect my project to it."
 
 **What it can manage**
 
@@ -25,90 +25,20 @@ The server is hosted by Seemi, so there's nothing to run yourself. This reposito
 |---|---|
 | **Server URL** | `https://cloudportal.seemi.net/mcp` |
 | **Transport** | Streamable HTTP |
-| **Sign-in** | OAuth 2.1 with Microsoft or Google, or an API key |
+| **Sign-in** | Microsoft or Google |
 | **Registry name** | `net.seemi/cloud` in the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=net.seemi/cloud) |
 
 ## Get started
 
-### Chat apps
+**In Claude:** add Seemi Cloud from the plugin directory, then sign in with Microsoft or Google.
 
-In Claude, ChatGPT, Gemini, Grok, Le Chat or Microsoft Copilot, add a custom connector with this URL and sign in:
+**In other AI apps and coding tools:** follow the [connection steps](https://cloud.seemi.net/features/mcp) for your app. They cover ChatGPT, Gemini, Grok, Le Chat, Microsoft Copilot, VS Code, Cursor, Codex and others.
 
-```text
-https://cloudportal.seemi.net/mcp
-```
-
-The [product page](https://cloud.seemi.net/features/mcp) has steps for each app.
-
-### Claude Code
-
-```bash
-claude plugin marketplace add seemitech/seemi-cloud-mcp
-claude plugin install seemi-cloud@seemitech
-```
-
-Then run `/mcp` and sign in.
-
-### Google Antigravity
-
-```bash
-agy plugin install https://github.com/seemitech/seemi-cloud-mcp
-```
-
-Antigravity opens your browser to sign in when the server connects.
-
-### Grok Build
-
-```bash
-grok plugin install seemitech/seemi-cloud-mcp --trust
-```
-
-### VS Code
-
-Add this to `.vscode/mcp.json`, then sign in when asked:
-
-```json
-{
-  "servers": {
-    "seemi-cloud": {
-      "type": "http",
-      "url": "https://cloudportal.seemi.net/mcp"
-    }
-  }
-}
-```
-
-### Cursor and other MCP clients
-
-Create an [API key](#use-an-api-key), then add this to your client's MCP configuration. For Cursor, that's `~/.cursor/mcp.json`.
-
-```json
-{
-  "mcpServers": {
-    "seemi-cloud": {
-      "url": "https://cloudportal.seemi.net/mcp",
-      "headers": {
-        "Authorization": "Bearer <SEEMI_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-### Use an API key
-
-Use a key for coding agents, scripts and any client that can't open a sign-in window.
-
-1. Sign in to the [Seemi portal](https://cloudportal.seemi.net) and create your organization.
-2. On the organization page, choose **Connect an AI agent**.
-3. Name the agent, choose what it may do, and create the key.
-4. Copy the key. It's shown only once.
-
-Keep keys out of git. If one is exposed, revoke it in the portal and create a new one.
+New to Seemi Cloud? You can create your organization while you sign in.
 
 ## Things to ask
 
-- "Create a MySQL database for this project in Amsterdam and add the settings to .env."
+- "Create a MySQL database for this project in Amsterdam and connect the project to it."
 - "Set up S3 storage for file uploads and create a key."
 - "Add a Redis cache for my sessions."
 - "Back up my database before I run this migration."
@@ -158,7 +88,7 @@ Permanent delete is never part of a preset. You have to turn it on yourself.
 ## Security and privacy
 
 - The plugin connects only to `cloudportal.seemi.net`.
-- It contains no scripts, hooks or binaries.
+- It contains only text and configuration, and runs nothing on your computer.
 - Seemi's information security management system is [certified to ISO/IEC 27001:2022](https://cloud.seemi.net/security/compliance).
 - The [privacy policy](https://cloud.seemi.net/privacy#ai-agents) explains what Seemi receives and logs from AI connections.
 
@@ -168,13 +98,13 @@ To report a vulnerability, see [SECURITY.md](SECURITY.md).
 
 | Problem | What to do |
 |---|---|
-| "This app can't connect to Seemi Cloud" | Your app isn't set up for sign-in yet. Use an [API key](#use-an-api-key). |
+| "This app can't connect to Seemi Cloud" | Your app isn't set up for sign-in yet. See the [connection steps](https://cloud.seemi.net/features/mcp), or email support. |
 | `PERMISSION_MISSING` | Add the permission to the agent in the portal. |
 | `FREE_SLOT_IN_USE` | You're already using your free allowance. Use that resource, or add a card and choose a paid plan. |
 | `RATE_LIMITED` | Wait for the time shown in the error, then try again. |
 | A free database has stopped | Open it in the portal and start it again. Your data isn't deleted. |
 
-The [agent guide](https://cloudportal.seemi.net/agents.md) lists every error and limit.
+See the [API reference](https://cloudportal.seemi.net/scalar/agent/) for more detail.
 
 ## Support
 
