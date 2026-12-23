@@ -1,19 +1,10 @@
-<p align="center">
-  <img src="assets/logo.png" alt="Seemi Cloud" width="160">
-</p>
+# Seemi Cloud MCP server
 
-<h1 align="center">Seemi Cloud MCP server</h1>
+![Seemi Cloud logo](assets/logo.png)
 
-<p align="center">
-  Create and manage cloud databases and storage from your AI assistant.
-</p>
+Create and manage cloud databases and storage from your AI assistant.
 
-<p align="center">
-  <a href="https://cloud.seemi.net/features/mcp">Product page</a> ·
-  <a href="https://cloudportal.seemi.net/agents.md">Agent guide</a> ·
-  <a href="https://cloud.seemi.net/pricing">Pricing</a> ·
-  <a href="https://cloud.seemi.net/status">Status</a>
-</p>
+[Product page](https://cloud.seemi.net/features/mcp) · [Agent guide](https://cloudportal.seemi.net/agents.md) · [Pricing](https://cloud.seemi.net/pricing) · [Status](https://cloud.seemi.net/status)
 
 ---
 

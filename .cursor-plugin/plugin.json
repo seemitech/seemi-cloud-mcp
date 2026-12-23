@@ -1,7 +1,7 @@
 {
   "name": "seemi-cloud",
   "displayName": "Seemi Cloud",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Create and manage PostgreSQL, MySQL, Redis, RabbitMQ and S3-compatible storage on Seemi Cloud from your AI agent, including backups and restores. Sign in with Microsoft or Google; free tier available.",
   "author": {
     "name": "Seemi Technology Group FZC"

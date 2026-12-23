@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- Simplified the README header so plugin directories can display it.
+- Added the plugin icon where the Claude directory looks for it.
+
 ## 1.1.0
 
 - Added support for Google Antigravity.

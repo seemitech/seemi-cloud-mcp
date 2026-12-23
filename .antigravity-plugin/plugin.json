@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "seemi-cloud",
   "displayName": "Seemi Cloud",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Create and manage PostgreSQL, MySQL, Redis, RabbitMQ and S3-compatible storage on Seemi Cloud, with backups and restores. Free tier available.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
