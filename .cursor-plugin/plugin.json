@@ -19,7 +19,7 @@
     "s3 storage",
     "mcp"
   ],
-  "logo": "assets/icon.png",
+  "logo": "https://cloud.seemi.net/images/seemi-cloud-logo.png",
   "category": "database",
   "mcpServers": "./.mcp.json"
 }

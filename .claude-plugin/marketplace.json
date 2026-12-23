@@ -1,5 +1,6 @@
 {
   "name": "seemitech",
+  "description": "Seemi Cloud plugins for managing databases and storage from your AI assistant.",
   "owner": {
     "name": "Seemi Technology Group FZC",
     "email": "cloud.support@seemi.net"

@@ -1,7 +1,5 @@
 # Seemi Cloud MCP server
 
-![Seemi Cloud logo](assets/logo.png)
-
 Create and manage cloud databases and storage from your AI assistant.
 
 [Product page](https://cloud.seemi.net/features/mcp) · [Agent guide](https://cloudportal.seemi.net/agents.md) · [Pricing](https://cloud.seemi.net/pricing) · [Status](https://cloud.seemi.net/status)

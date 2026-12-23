@@ -9,7 +9,6 @@
   "homepage": "https://cloud.seemi.net",
   "repository": "https://github.com/seemitech/seemi-cloud-mcp",
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "seemi",
     "seemi cloud",

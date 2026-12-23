@@ -3,7 +3,7 @@
 ## 1.1.1
 
 - Simplified the README header so plugin directories can display it.
-- Added the plugin icon where the Claude directory looks for it.
+- Removed the bundled images. Logos now load from cloud.seemi.net.
 
 ## 1.1.0
 
