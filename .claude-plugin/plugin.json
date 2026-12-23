@@ -20,5 +20,7 @@
     "s3 storage",
     "mcp"
   ],
+  "documentationUrl": "https://cloud.seemi.net/features/mcp",
+  "supportUrl": "https://cloud.seemi.net/company/contact",
   "privacyPolicyUrl": "https://cloud.seemi.net/privacy"
 }
